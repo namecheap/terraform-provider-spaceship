@@ -11,7 +11,7 @@ require (
 	github.com/hashicorp/terraform-plugin-go v0.31.0
 	github.com/hashicorp/terraform-plugin-log v0.11.0
 	github.com/hashicorp/terraform-plugin-testing v1.16.0
-	github.com/namecheap/go-spaceship-sdk v0.2.2
+	github.com/namecheap/go-spaceship-sdk v0.2.3
 	golang.org/x/sync v0.25.0
 )
 
