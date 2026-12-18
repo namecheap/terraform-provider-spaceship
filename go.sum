@@ -138,8 +138,8 @@ github.com/mitchellh/mapstructure v1.5.0 h1:jeMsZIYE/09sWLaz43PL7Gy6RuMjD2eJVyua
 github.com/mitchellh/mapstructure v1.5.0/go.mod h1:bFUtVrKA4DC2yAKiSyO/QUcy7e+RRV2QTWOzhPopBRo=
 github.com/mitchellh/reflectwalk v1.0.2 h1:G2LzWKi524PWgd3mLHV8Y5k7s6XUvT0Gef6zxSIeXaQ=
 github.com/mitchellh/reflectwalk v1.0.2/go.mod h1:mSTlrgnPZtwu0c4WaC2kGObEpuNDbx0jmZXqmk4esnw=
-github.com/namecheap/go-spaceship-sdk v0.2.3 h1:byXW0tTcnf0p0mi0n89tKAEpHqZ4psi9JjCuH9TH3to=
-github.com/namecheap/go-spaceship-sdk v0.2.3/go.mod h1:XeLDVp7kpbvPyedge55ULATaOtBOxZqY3xx/bGfGkD0=
+github.com/namecheap/go-spaceship-sdk v0.2.4 h1:pYwdOZOtwVsTUkoqX7getN955/JENW9EvIyZtX71jJQ=
+github.com/namecheap/go-spaceship-sdk v0.2.4/go.mod h1:saMvl6vvnC9Y9U7OAE/bN9DMyGFmmzT3/49kf0wiAF4=
 github.com/oklog/run v1.2.0 h1:O8x3yXwah4A73hJdlrwo/2X6J62gE5qTMusH0dvz60E=
 github.com/oklog/run v1.2.0/go.mod h1:mgDbKRSwPhJfesJ4PntqFUbKQRZ50NgmZTSPlFA0YFk=
 github.com/pjbgf/sha1cd v0.3.2 h1:a9wb0bp1oC2TGwStyn0Umc/IGKQnEgF0vVaZ8QF8eo4=
