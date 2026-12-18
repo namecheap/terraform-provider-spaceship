@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.8](https://github.com/namecheap/terraform-provider-spaceship/compare/v1.0.7...v1.0.8) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump go-spaceship-sdk to 0.2.4, golang.org/x/net to 0.64.0 and Go toolchain to 1.26.12 ([#166](https://github.com/namecheap/terraform-provider-spaceship/issues/166)) ([5afb818](https://github.com/namecheap/terraform-provider-spaceship/commit/5afb818e3468a9c683fdffcbcc74445bd6e8749f))
+
 ## [1.0.7](https://github.com/namecheap/terraform-provider-spaceship/compare/v1.0.6...v1.0.7) (2026-11-20)
 
 
